@@ -16,7 +16,7 @@ Personal portfolio and CV of **Ikram Ul Haq**, Ph.D. researcher in Biomedical Im
 - Transferable and Explainable Deep Learning Framework for Brain Tumor and COVID-19 Pneumonia Detection. *IEEE MMU Engineering Conference*, 2025. (first author)
 - Visual Knowledge Distillation-Based Pneumonia Classification. *ICMLC*, Springer Nature, 2025.
 
-Full list on the [website](https://ikramtalha.github.io/cv/#publications).
+Full list on the [website](https://ikramtalha.github.io/portfolio/#publications).
 
 ## Contact
 ikramulhaq@bit.edu.cn
