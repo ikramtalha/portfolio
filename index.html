@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ikram Ul Haq | Explainable AI for Medical Imaging</title>
+<meta name="description" content="Ikram Ul Haq is a Ph.D. researcher at Beijing Institute of Technology working on explainable and multimodal deep learning for medical image analysis.">
+<meta name="author" content="Ikram Ul Haq">
+<meta name="keywords" content="Ikram Ul Haq, explainable AI, XAI, medical image analysis, multimodal deep learning, computer vision, biomedical informatics, Beijing Institute of Technology">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ikram Ul Haq | Explainable AI for Medical Imaging">
+<meta property="og:description" content="Ph.D. researcher building explainable, multimodal deep learning models for medical image analysis.">
+<meta property="og:url" content="https://ikramtalha.github.io/cv/">
+<meta property="og:image" content="https://ikramtalha.github.io/cv/assets/profile.jpg">
+<meta name="twitter:card" content="summary">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="canonical" href="https://ikramtalha.github.io/cv/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Ikram Ul Haq",
+  "jobTitle": "Ph.D. Researcher, Biomedical Image Processing",
+  "affiliation": { "@type": "CollegeOrUniversity", "name": "Beijing Institute of Technology" },
+  "email": "mailto:ikramulhaq@bit.edu.cn",
+  "url": "https://ikramtalha.github.io/cv/",
+  "knowsAbout": ["Explainable Artificial Intelligence", "Medical Image Analysis", "Multimodal Deep Learning", "Computer Vision", "Biomedical Informatics"]
+}
+</script>
+<style>
+  :root {
+    --bg: #fbfbf9;
+    --surface: #ffffff;
+    --text: #1b222b;
+    --muted: #5a6472;
+    --line: #e2e6ea;
+    --accent: #0f6e78;
+    --accent-ink: #ffffff;
+    --accent-soft: #e3f1f2;
+    --max: 1040px;
+    --radius: 12px;
+  }
+  [data-theme="dark"] {
+    --bg: #10151b;
+    --surface: #161d25;
+    --text: #e5e9ed;
+    --muted: #9aa5b1;
+    --line: #26303b;
+    --accent: #5cc2cc;
+    --accent-ink: #0b1216;
+    --accent-soft: #17323a;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 72px; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.65;
+    font-size: 16px;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
+  .wrap { max-width: var(--max); margin: 0 auto; padding: 0 24px; }
+  .skip { position: absolute; left: -999px; }
+  .skip:focus { left: 12px; top: 12px; z-index: 100; background: var(--surface); padding: 8px 12px; }
+
+  /* Nav */
+  nav {
+    position: sticky; top: 0; z-index: 20;
+    background: color-mix(in srgb, var(--bg) 90%, transparent);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--line);
+  }
+  nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 60px; gap: 16px; }
+  nav .brand { font-weight: 700; color: var(--text); letter-spacing: -.01em; }
+  nav .brand:hover { text-decoration: none; }
+  nav ul { list-style: none; display: flex; gap: 22px; margin: 0; padding: 0; }
+  nav ul a { color: var(--muted); font-size: 14px; font-weight: 500; }
+  nav ul a:hover, nav ul a.active { color: var(--accent); text-decoration: none; }
+  .nav-right { display: flex; align-items: center; gap: 10px; }
+  .icon-btn {
+    width: 36px; height: 36px; display: inline-grid; place-items: center;
+    border: 1px solid var(--line); border-radius: 8px; background: var(--surface);
+    color: var(--text); cursor: pointer; font-size: 16px;
+  }
+  #menu-btn { display: none; }
+  @media (max-width: 820px) {
+    #menu-btn { display: inline-grid; }
+    nav ul {
+      display: none; position: absolute; top: 60px; left: 0; right: 0;
+      flex-direction: column; gap: 0; background: var(--surface); border-bottom: 1px solid var(--line);
+    }
+    nav ul.open { display: flex; }
+    nav ul a { display: block; padding: 12px 24px; font-size: 15px; }
+  }
+
+  /* Hero */
+  header.hero { padding: 72px 0 56px; border-bottom: 1px solid var(--line); }
+  .hero-grid { display: grid; grid-template-columns: 1fr auto; gap: 48px; align-items: center; }
+  .hero .eyebrow { color: var(--accent); font-weight: 600; font-size: 13px; letter-spacing: .06em; text-transform: uppercase; }
+  .hero h1 { font-size: clamp(36px, 5.5vw, 54px); line-height: 1.1; margin: 10px 0 16px; letter-spacing: -.02em; }
+  .hero p.lead { font-size: 19px; color: var(--muted); max-width: 640px; margin: 0 0 28px; }
+  .hero .photo {
+    width: 200px; height: 200px; border-radius: 50%; object-fit: cover;
+    border: 4px solid var(--surface); box-shadow: 0 0 0 1px var(--line), 0 12px 32px rgba(0,0,0,.12);
+  }
+  .meta-line { display: flex; flex-wrap: wrap; gap: 6px 18px; color: var(--muted); font-size: 14px; margin-bottom: 26px; }
+  @media (max-width: 720px) {
+    .hero-grid { grid-template-columns: 1fr; gap: 28px; }
+    .hero .photo { width: 132px; height: 132px; order: -1; }
+  }
+  .actions { display: flex; flex-wrap: wrap; gap: 10px; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 10px 18px; border-radius: 8px; font-size: 15px; font-weight: 600;
+    border: 1px solid var(--line); color: var(--text); background: var(--surface);
+    transition: border-color .15s, transform .15s;
+  }
+  .btn:hover { border-color: var(--accent); text-decoration: none; transform: translateY(-1px); }
+  .btn.primary { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+  .btn svg { width: 16px; height: 16px; }
+
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-top: 48px; }
+  @media (max-width: 720px) { .stats { grid-template-columns: repeat(2, 1fr); } }
+  .stat { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 18px; }
+  .stat b { display: block; font-size: 28px; color: var(--accent); line-height: 1.2; }
+  .stat span { font-size: 13px; color: var(--muted); }
+
+  /* Sections */
+  section { padding: 64px 0; border-bottom: 1px solid var(--line); }
+  .section-head { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; margin-bottom: 26px; flex-wrap: wrap; }
+  section h2 { font-size: 28px; margin: 0; letter-spacing: -.01em; }
+  .section-head p { margin: 0; color: var(--muted); font-size: 15px; }
+  section h3 { font-size: 17px; margin: 0; line-height: 1.4; }
+  .two-col { display: grid; grid-template-columns: 1.4fr 1fr; gap: 40px; }
+  @media (max-width: 820px) { .two-col { grid-template-columns: 1fr; } }
+  .about p { margin: 0 0 14px; }
+
+  .tags { display: flex; flex-wrap: wrap; gap: 8px; }
+  .tag { background: var(--accent-soft); color: var(--accent); font-size: 13px; font-weight: 600; padding: 5px 12px; border-radius: 999px; }
+  .tag.plain { background: var(--surface); color: var(--text); border: 1px solid var(--line); font-weight: 500; }
+
+  .facts { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; }
+  .facts dl { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 10px 16px; font-size: 15px; }
+  .facts dt { color: var(--muted); }
+  .facts dd { margin: 0; font-weight: 500; }
+
+  .grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; }
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; transition: border-color .15s; }
+  .card:hover { border-color: color-mix(in srgb, var(--accent) 45%, var(--line)); }
+  .card .kicker { font-size: 12px; font-weight: 700; color: var(--accent); text-transform: uppercase; letter-spacing: .05em; margin-bottom: 6px; }
+  .card p { margin: 8px 0 0; color: var(--muted); font-size: 15px; }
+  .card .refs { margin-top: 12px; font-size: 13px; color: var(--muted); }
+
+  /* Publications */
+  .toolbar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between; margin-bottom: 18px; }
+  .filters { display: flex; flex-wrap: wrap; gap: 8px; }
+  .filters button {
+    font: inherit; font-size: 14px; cursor: pointer;
+    background: var(--surface); color: var(--muted);
+    border: 1px solid var(--line); border-radius: 999px; padding: 6px 14px;
+  }
+  .filters button[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+  .search {
+    font: inherit; font-size: 14px; padding: 7px 12px; min-width: 220px;
+    border: 1px solid var(--line); border-radius: 8px; background: var(--surface); color: var(--text);
+  }
+  .pubs { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 4px 22px; }
+  .pub { display: grid; grid-template-columns: 58px 1fr; gap: 16px; padding: 18px 0; border-top: 1px solid var(--line); }
+  .pub:first-child { border-top: none; }
+  .pub .year { font-weight: 700; color: var(--accent); }
+  .pub .title { font-weight: 600; line-height: 1.45; }
+  .pub .authors { font-size: 14px; color: var(--muted); margin-top: 4px; }
+  .pub .authors b { color: var(--text); }
+  .pub .venue { font-size: 14px; margin-top: 4px; }
+  .pub .venue i { color: var(--text); }
+  .pub .links { margin-top: 8px; display: flex; gap: 8px; flex-wrap: wrap; }
+  .pub .links a, .pub .links button {
+    font: inherit; font-size: 12px; font-weight: 600; cursor: pointer;
+    border: 1px solid var(--line); border-radius: 6px; padding: 2px 9px; background: transparent; color: var(--muted);
+  }
+  .pub .links a:hover, .pub .links button:hover { color: var(--accent); border-color: var(--accent); text-decoration: none; }
+  .badge { display: inline-block; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; padding: 1px 7px; border-radius: 4px; margin-left: 6px; vertical-align: 1px; border: 1px solid var(--line); color: var(--muted); }
+  .badge.first { border-color: var(--accent); color: var(--accent); }
+  .empty { padding: 20px 0; color: var(--muted); }
+
+  .review { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
+  .review li { background: var(--surface); border: 1px solid var(--line); border-left: 3px solid var(--accent); border-radius: 8px; padding: 14px 18px; }
+  .review .meta { color: var(--muted); font-size: 14px; margin-top: 2px; }
+  .subhead { font-size: 19px; margin: 44px 0 16px; }
+
+  /* Timeline */
+  .timeline { border-left: 2px solid var(--line); padding-left: 24px; margin-left: 6px; }
+  .tl-item { position: relative; margin-bottom: 28px; }
+  .tl-item:last-child { margin-bottom: 0; }
+  .tl-item::before { content: ""; position: absolute; left: -32px; top: 6px; width: 12px; height: 12px; border-radius: 50%; background: var(--bg); border: 3px solid var(--accent); }
+  .tl-item .when { font-size: 13px; color: var(--accent); font-weight: 700; letter-spacing: .02em; }
+  .tl-item .where { color: var(--muted); font-size: 15px; }
+  .tl-item ul { margin: 10px 0 0; padding-left: 18px; color: var(--muted); font-size: 15px; }
+  .tl-item li { margin-bottom: 4px; }
+
+  .skills { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; }
+  .skills .card h3 { margin-bottom: 12px; }
+  .lang-row { display: flex; justify-content: space-between; font-size: 15px; padding: 6px 0; border-top: 1px solid var(--line); }
+  .lang-row:first-of-type { border-top: none; }
+  .lang-row span { color: var(--muted); }
+
+  /* Contact */
+  .contact { text-align: center; padding: 72px 0; }
+  .contact h2 { margin-bottom: 10px; }
+  .contact p { color: var(--muted); max-width: 560px; margin: 0 auto 26px; }
+  .contact .actions { justify-content: center; }
+  footer { padding: 28px 0 40px; color: var(--muted); font-size: 13px; }
+  footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; }
+
+  /* Toast */
+  .toast { position: fixed; bottom: 24px; left: 50%; transform: translateX(-50%) translateY(20px); opacity: 0;
+    background: var(--text); color: var(--bg); padding: 10px 16px; border-radius: 8px; font-size: 14px; transition: all .2s; pointer-events: none; }
+  .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+  .js .reveal { opacity: 0; transform: translateY(12px); transition: opacity .5s ease, transform .5s ease; }
+  .js .reveal.in { opacity: 1; transform: none; }
+  @media (prefers-reduced-motion: reduce) { .reveal { opacity: 1; transform: none; transition: none; } html { scroll-behavior: auto; } }
+
+  @media print {
+    nav, .actions, .toolbar, .pub .links, .contact .actions, .toast { display: none !important; }
+    section, header.hero { padding: 20px 0; }
+    .reveal { opacity: 1; transform: none; }
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<nav aria-label="Main">
+  <div class="wrap">
+    <a class="brand" href="#top">Ikram Ul Haq</a>
+    <ul id="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#research">Research</a></li>
+      <li><a href="#publications">Publications</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <button class="icon-btn" id="theme-btn" aria-label="Toggle dark mode" title="Toggle dark mode"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+      <button class="icon-btn" id="menu-btn" aria-label="Open menu" aria-expanded="false">☰</button>
+    </div>
+  </div>
+</nav>
+
+<main id="main">
+<header class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow">Ph.D. Researcher · Biomedical Image Processing</div>
+      <h1>Ikram Ul Haq</h1>
+      <p class="lead">I build explainable, multimodal deep learning models for medical image analysis. My work fuses imaging with clinical data so that diagnostic AI is accurate and its decisions can be inspected by clinicians.</p>
+      <div class="meta-line">
+        <span>📍 Beijing, China</span>
+        <span>🎓 Beijing Institute of Technology</span>
+        <span>✉️ <a href="mailto:ikramulhaq@bit.edu.cn">ikramulhaq@bit.edu.cn</a></span>
+      </div>
+      <div class="actions">
+        <a class="btn primary" href="assets/Ikram_Ul_Haq_CV.pdf" download>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 21h14"/></svg>
+          Download CV
+        </a>
+        <a class="btn" href="cv.html">View CV online</a>
+        <a class="btn" href="mailto:ikramulhaq@bit.edu.cn">Contact</a>
+        <a class="btn" href="https://github.com/ikramtalha" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+    <img class="photo" src="assets/profile.jpg" alt="Portrait of Ikram Ul Haq" width="200" height="200">
+  </div>
+  <div class="wrap">
+    <div class="stats">
+      <div class="stat"><b data-count="8">8</b><span>Peer-reviewed publications</span></div>
+      <div class="stat"><b data-count="3">3</b><span>First-author papers</span></div>
+      <div class="stat"><b data-count="5">5</b><span>Manuscripts under review</span></div>
+      <div class="stat"><b style="font-size:18px;padding:5px 0 4px">IEEE · Elsevier · Springer</b><span>Publishers</span></div>
+    </div>
+  </div>
+</header>
+
+<section id="about" class="reveal">
+  <div class="wrap">
+    <div class="section-head"><h2>About</h2></div>
+    <div class="two-col">
+      <div class="about">
+        <p>I am a Ph.D. researcher in Biomedical Image Processing at Beijing Institute of Technology. I design interpretable deep learning frameworks that combine medical images with clinical data for disease diagnosis.</p>
+        <p>My published work covers skin cancer detection, brain tumor and pneumonia classification, lung nodule segmentation, pulmonary disease classification and leukemia classification, in venues including <i>Biomedical Signal Processing and Control</i> (Elsevier) and IEEE BIBM.</p>
+        <p>Since 2019 I have also worked as a software developer, running HPC environments and optimizing Python pipelines for large biomedical datasets. That engineering background shapes how I build research code: efficient, monitored and reproducible.</p>
+        <div class="tags" style="margin-top:20px">
+          <span class="tag">Explainable AI</span>
+          <span class="tag">Medical Image Analysis</span>
+          <span class="tag">Multimodal Deep Learning</span>
+          <span class="tag">Computer Vision</span>
+          <span class="tag">Biomedical Informatics</span>
+          <span class="tag">Big Data Analytics</span>
+        </div>
+      </div>
+      <aside class="facts">
+        <dl>
+          <dt>Position</dt><dd>Ph.D. Researcher</dd>
+          <dt>Institution</dt><dd>Beijing Institute of Technology</dd>
+          <dt>Field</dt><dd>Biomedical Image Processing</dd>
+          <dt>Industry</dt><dd>Software Developer, Smartan Solver (2019–present)</dd>
+          <dt>Languages</dt><dd>Urdu, English, Chinese (basic)</dd>
+          <dt>Open to</dt><dd>Research collaboration, postdoctoral roles</dd>
+        </dl>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section id="research" class="reveal">
+  <div class="wrap">
+    <div class="section-head"><h2>Research Areas</h2><p>Explainability and data fusion across imaging modalities</p></div>
+    <div class="grid2">
+      <div class="card">
+        <div class="kicker">Dermatology</div>
+        <h3>Multimodal skin cancer detection</h3>
+        <p>CNN-Transformer models that fuse dermoscopic images with clinical metadata to separate melanoma from non-melanoma skin cancers, with explanations for each prediction.</p>
+        <div class="refs">XAAI-Ledger (BSPC 2026) · one manuscript under review</div>
+      </div>
+      <div class="card">
+        <div class="kicker">Neuro and chest imaging</div>
+        <h3>Transferable, explainable classifiers</h3>
+        <p>Transfer learning frameworks for brain tumor and COVID-19 pneumonia detection, plus knowledge distillation and ConvNeXt with self-attention for pulmonary disease.</p>
+        <div class="refs">IEEE MMU 2025 · ICMLC 2025 · IEEE ADMIT 2025</div>
+      </div>
+      <div class="card">
+        <div class="kicker">Segmentation</div>
+        <h3>Lung and brain segmentation</h3>
+        <p>U-Net variants for CT lung nodule and chest X-ray lung segmentation, and multimodal MRI networks for multiclass brain region segmentation.</p>
+        <div class="refs">DeepFuse U-Net (Curr. Bioinform. 2026) · two under review</div>
+      </div>
+      <div class="card">
+        <div class="kicker">Hematology</div>
+        <h3>Region-based explanations</h3>
+        <p>Class activation methods that localize the image regions behind a prediction, applied to acute lymphoblastic leukemia classification.</p>
+        <div class="refs">Visual-CAM (IEEE BIBM 2026)</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="publications" class="reveal">
+  <div class="wrap">
+    <div class="section-head"><h2>Publications</h2><p id="pub-count"></p></div>
+    <div class="toolbar">
+      <div class="filters" role="group" aria-label="Filter publications">
+        <button aria-pressed="true" data-filter="all">All</button>
+        <button aria-pressed="false" data-filter="journal">Journals</button>
+        <button aria-pressed="false" data-filter="conference">Conferences</button>
+        <button aria-pressed="false" data-filter="first">First author</button>
+      </div>
+      <input class="search" id="pub-search" type="search" placeholder="Search titles or venues" aria-label="Search publications">
+    </div>
+    <div class="pubs" id="pub-list"></div>
+
+    <h3 class="subhead">Under review</h3>
+    <ul class="review">
+      <li><b>A Multi-Modal Deep Learning Framework for Classifying Melanoma and Non-Melanoma Skin Cancers Using Dermoscopic Images and Clinical Metadata</b><div class="meta">First author · Egyptian Informatics Journal (SCI) · submitted Feb 2026</div></li>
+      <li><b>An Enhanced Comparative Study of Machine Learning Models for Cardiovascular Disease Prognosis</b><div class="meta">First author · International Journal of Pattern Recognition and Artificial Intelligence (SCI) · submitted Sep 2025</div></li>
+      <li><b>Generalized Hybrid Tumor Neural Network for Multiclass Brain Region Segmentation: A Deeply Optimized Multimodal MRI Framework Using the EurMor Dataset</b><div class="meta">Co-author · submitted Dec 2025</div></li>
+      <li><b>FEAM-U-Net: Frequency-Enhanced Attention U-Net for Lung Segmentation in Chest X-Rays</b><div class="meta">Co-author</div></li>
+      <li><b>CIB-Fusion: Guided Cross-Modal Information Bottleneck Learning for Multimodal Classification</b><div class="meta">CCF-B conference</div></li>
+    </ul>
+  </div>
+</section>
+
+<section id="experience" class="reveal">
+  <div class="wrap">
+    <div class="section-head"><h2>Experience</h2></div>
+    <div class="timeline">
+      <div class="tl-item">
+        <div class="when">2019 – PRESENT</div>
+        <h3>Software Developer</h3>
+        <div class="where">Smartan Solver · Faisalabad, Pakistan</div>
+        <ul>
+          <li>Designed and maintained Python software architectures that reduce training time and compute overhead for data-heavy tasks.</li>
+          <li>Managed high-performance computing environments and allocated resources for large biomedical datasets.</li>
+          <li>Implemented security and monitoring tools to keep long model-training runs stable.</li>
+          <li>Validated software performance through controlled experimental design.</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3 class="subhead">Projects</h3>
+    <div class="grid2">
+      <div class="card"><div class="kicker">Big data</div><h3>Hadoop for efficient data processing</h3><p>Compatibility study of the Hadoop framework for analyzing and processing large datasets.</p></div>
+      <div class="card"><div class="kicker">Databases</div><h3>Single cache system</h3><p>A caching design that improves both database security and performance. Published at IEEE ICBCTIS 2024.</p></div>
+      <div class="card"><div class="kicker">Image processing</div><h3>Aerial image feature extraction</h3><p>Feature extraction from aerial images using frequency-domain processing.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="education" class="reveal">
+  <div class="wrap">
+    <div class="section-head"><h2>Education</h2></div>
+    <div class="timeline">
+      <div class="tl-item">
+        <div class="when">IN PROGRESS</div>
+        <h3>Ph.D., Biomedical Image Processing</h3>
+        <div class="where">Beijing Institute of Technology · Beijing, China</div>
+      </div>
+      <div class="tl-item">
+        <div class="when">2016 – 2018</div>
+        <h3>M.Sc., Computer Science</h3>
+        <div class="where">University of Agriculture · Faisalabad, Pakistan</div>
+      </div>
+      <div class="tl-item">
+        <div class="when">2011 – 2015</div>
+        <h3>B.Sc., Computer Science</h3>
+        <div class="where">National College of Business Administration and Economics · Lahore, Pakistan</div>
+      </div>
+    </div>
+    <h3 class="subhead">Training</h3>
+    <div class="card">
+      <h3>Technical and Patent Writing Workshop</h3>
+      <div class="where" style="color:var(--muted);font-size:15px">University of Agriculture, Faisalabad</div>
+      <p>Structuring research manuscripts, and the legal and technical requirements for filing software patents.</p>
+    </div>
+  </div>
+</section>
+
+<section id="skills" class="reveal">
+  <div class="wrap">
+    <div class="section-head"><h2>Skills</h2></div>
+    <div class="skills">
+      <div class="card">
+        <h3>Programming</h3>
+        <div class="tags"><span class="tag plain">Python</span><span class="tag plain">MATLAB</span><span class="tag plain">C</span><span class="tag plain">Julia</span><span class="tag plain">JavaScript</span><span class="tag plain">PHP</span><span class="tag plain">HTML5 / CSS3 / SCSS</span></div>
+      </div>
+      <div class="card">
+        <h3>Research</h3>
+        <div class="tags"><span class="tag plain">Problem formulation</span><span class="tag plain">Experimental design</span><span class="tag plain">Statistical analysis</span><span class="tag plain">IBM SPSS</span><span class="tag plain">LaTeX</span><span class="tag plain">Scientific writing</span></div>
+      </div>
+      <div class="card">
+        <h3>Systems</h3>
+        <div class="tags"><span class="tag plain">HPC management</span><span class="tag plain">Resource allocation</span><span class="tag plain">Performance monitoring</span><span class="tag plain">Hadoop</span><span class="tag plain">Database optimization</span></div>
+      </div>
+      <div class="card">
+        <h3>Languages</h3>
+        <div class="lang-row"><b>Urdu</b><span>Native</span></div>
+        <div class="lang-row"><b>English</b><span>C2 reading and writing · B2 spoken</span></div>
+        <div class="lang-row"><b>Chinese</b><span>A1</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact reveal">
+  <div class="wrap">
+    <h2>Let's work together</h2>
+    <p>I welcome research collaborations on explainable and multimodal AI for medical imaging, and conversations about postdoctoral and research positions.</p>
+    <div class="actions">
+      <a class="btn primary" href="mailto:ikramulhaq@bit.edu.cn">ikramulhaq@bit.edu.cn</a>
+      <button class="btn" id="copy-email" type="button">Copy email</button>
+      <a class="btn" href="assets/Ikram_Ul_Haq_CV.pdf" download>Download CV</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Ikram Ul Haq</span>
+    <span>Last updated December 2026</span>
+  </div>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+  document.documentElement.classList.add("js");
+  // ---------- Publications ----------
+  // type: "journal" or "conference"; first: true when first author.
+  // Paste a DOI (e.g. "10.1016/j.bspc.2026.xxxxx") into doi, or any URL into link.
+  const ME = "Ikram Ul Haq";
+  const pubs = [
+    { year: 2026, type: "journal", first: true, doi: "", link: "",
+      title: "XAAI-Ledger: An Explainable CNN-Transformer-Based Multi-Modal Deep Learning Framework for Early Detection of Melanoma and Non-Melanoma Skin Cancers Using Dermoscopic and Clinical Data",
+      authors: "Ikram Ul Haq, Humayra Atia Joarder, Abdullah Ayub Khan, Xuyang Shi, Jamil Abedalrahim Jamil Alsayaydeh, Mohd Faizal Bin Yusof, Masrullizam Bin Mat Ibrahim, Hannoud Almoghrabi, Ahmad Ali AlZubi",
+      venue: "Biomedical Signal Processing and Control", publisher: "Elsevier" },
+    { year: 2026, type: "conference", first: false, note: "CCF-B", doi: "", link: "",
+      title: "Visual-CAM: Region-Based Explainable Framework for Acute Lymphoblastic Leukemia Classification",
+      authors: "Muhammad Umair Raza, Ikram Ul Haq, Fu Jie, Faisal Saeed, Xiaolin Jia, Jie Chen, Jianqiang Li",
+      venue: "IEEE International Conference on Bioinformatics and Biomedicine (BIBM)", publisher: "IEEE" },
+    { year: 2026, type: "journal", first: false, doi: "", link: "",
+      title: "Optimizing CT-Based Lung Nodule Segmentation Using DeepFuse U-Net: An Improved Deep Learning Approach",
+      authors: "Xuyang Shi, Nadia Arfaq, Ehsan Ali Khan, Hassam Ishfaq, Ikram Ul Haq",
+      venue: "Current Bioinformatics", publisher: "Bentham Science" },
+    { year: 2025, type: "conference", first: true, doi: "", link: "",
+      title: "Transferable and Explainable Deep Learning Framework for Brain Tumor and COVID-19 Pneumonia Detection from Medical Imaging",
+      authors: "Ikram Ul Haq, Asad Ullah, Amna Khatoon, Adil Khan, Shabeer Ahmad, Mardeni Bin Roslee",
+      venue: "Multimedia University Engineering Conference", publisher: "IEEE" },
+    { year: 2025, type: "conference", first: false, doi: "", link: "",
+      title: "Hybrid Deep Learning with ConvNeXt and Self-Attention for Pulmonary Disease Classification",
+      authors: "A. Nadia, A. Saira, W. Amin, Ikram Ul Haq, A. Muqaddas, X. Shi",
+      venue: "International Conference on Algorithms, Data Mining, and Information Technology (ADMIT), pp. 1–7", publisher: "IEEE" },
+    { year: 2025, type: "conference", first: false, doi: "", link: "",
+      title: "Visual Knowledge Distillation-Based Pneumonia Classification",
+      authors: "Ubaidullah Khan, Yuyu Zhu, Ikram Ul Haq, Haoran Li, Muhammad Umair Raza, Hein Venter",
+      venue: "17th International Conference on Machine Learning and Computing (ICMLC), pp. 431–441", publisher: "Springer Nature" },
+    { year: 2024, type: "conference", first: true, doi: "", link: "",
+      title: "Improving Security and Performance of Databases Through Single Cache System",
+      authors: "Ikram Ul Haq, S. Khan, M. Khan, S. Tamsal",
+      venue: "4th International Conference on Blockchain Technology and Information Security (ICBCTIS), pp. 89–95", publisher: "IEEE" },
+    { year: 2023, type: "journal", first: false, doi: "", link: "",
+      title: "Digital Twin Technology Based Lithium-Ion Battery Management System for Smart Use",
+      authors: "Misbah Noreen, Abid Hussain, Muhammad Waqas Akbar, Shakeel Ahmed, Khurram Rasheed, Muhammad Usama Raza, Muhammad Imtiaz, Ikram Ul Haq",
+      venue: "International Journal of Multidisciplinary Research and Studies", publisher: "" }
+  ];
+
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const list = document.getElementById("pub-list");
+  const search = document.getElementById("pub-search");
+  let filter = "all";
+
+  function apa(p) {
+    return `${p.authors} (${p.year}). ${p.title}. ${p.venue}${p.publisher ? ". " + p.publisher : ""}.` + (p.doi ? ` https://doi.org/${p.doi}` : "");
+  }
+  function render() {
+    const q = search.value.trim().toLowerCase();
+    const rows = pubs.filter(p =>
+      (filter === "all" || (filter === "first" ? p.first : p.type === filter)) &&
+      (!q || (p.title + " " + p.venue + " " + p.authors).toLowerCase().includes(q)));
+    document.getElementById("pub-count").textContent = `${rows.length} of ${pubs.length} shown`;
+    if (!rows.length) { list.innerHTML = '<div class="empty">No publications match.</div>'; return; }
+    list.innerHTML = rows.map(p => {
+      const i = pubs.indexOf(p);
+      const url = p.doi ? "https://doi.org/" + p.doi : p.link;
+      const authors = esc(p.authors).replace(ME, "<b>" + ME + "</b>");
+      const badges = (p.first ? '<span class="badge first">First author</span>' : "") +
+                     (p.note ? `<span class="badge">${esc(p.note)}</span>` : "");
+      const links = (url ? `<a href="${esc(url)}" target="_blank" rel="noopener">${p.doi ? "DOI" : "Paper"}</a>` : "") +
+                    `<button type="button" data-cite="${i}">Copy citation</button>`;
+      return `<article class="pub"><div class="year">${p.year}</div><div>
+        <div class="title">${esc(p.title)}</div>
+        <div class="authors">${authors}</div>
+        <div class="venue"><i>${esc(p.venue)}</i>${p.publisher ? " · " + esc(p.publisher) : ""}${badges}</div>
+        <div class="links">${links}</div></div></article>`;
+    }).join("");
+  }
+  document.querySelectorAll(".filters button").forEach(btn => btn.addEventListener("click", () => {
+    document.querySelectorAll(".filters button").forEach(b => b.setAttribute("aria-pressed", "false"));
+    btn.setAttribute("aria-pressed", "true");
+    filter = btn.dataset.filter;
+    render();
+  }));
+  search.addEventListener("input", render);
+  list.addEventListener("click", e => {
+    const b = e.target.closest("[data-cite]");
+    if (b) copy(apa(pubs[+b.dataset.cite]), "Citation copied");
+  });
+  render();
+
+  // ---------- Utilities ----------
+  const toast = document.getElementById("toast");
+  function copy(text, msg) {
+    const done = () => { toast.textContent = msg; toast.classList.add("show"); setTimeout(() => toast.classList.remove("show"), 1800); };
+    if (navigator.clipboard) navigator.clipboard.writeText(text).then(done, done); else done();
+  }
+  document.getElementById("copy-email").addEventListener("click", () => copy("ikramulhaq@bit.edu.cn", "Email copied"));
+
+  // Theme
+  const root = document.documentElement;
+  function setTheme(t) { root.setAttribute("data-theme", t); try { localStorage.setItem("theme", t); } catch (e) {} }
+  let saved = null; try { saved = localStorage.getItem("theme"); } catch (e) {}
+  setTheme(saved || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"));
+  document.getElementById("theme-btn").addEventListener("click", () =>
+    setTheme(root.getAttribute("data-theme") === "dark" ? "light" : "dark"));
+
+  // Mobile menu
+  const menuBtn = document.getElementById("menu-btn"), navLinks = document.getElementById("nav-links");
+  menuBtn.addEventListener("click", () => {
+    const open = navLinks.classList.toggle("open");
+    menuBtn.setAttribute("aria-expanded", open);
+  });
+  navLinks.addEventListener("click", e => { if (e.target.tagName === "A") navLinks.classList.remove("open"); });
+
+  // Active section + reveal
+  const links = [...document.querySelectorAll("#nav-links a")];
+  const io = new IntersectionObserver(entries => entries.forEach(en => {
+    if (en.isIntersecting) {
+      en.target.classList.add("in");
+      links.forEach(a => a.classList.toggle("active", a.getAttribute("href") === "#" + en.target.id));
+    }
+  }), { rootMargin: "-40% 0px -55% 0px" });
+  document.querySelectorAll("section").forEach(s => io.observe(s));
+  const io2 = new IntersectionObserver(es => es.forEach(e => e.isIntersecting && e.target.classList.add("in")), { threshold: .08 });
+  document.querySelectorAll(".reveal").forEach(s => io2.observe(s));
+</script>
+</body>
+</html>
